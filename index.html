@@ -37,14 +37,10 @@
 
         h1 { 
             margin-bottom: 15px; 
-            color: #ffffff; 
+            color: #ffffff; /* Título todo a branco */
             font-size: 1.8rem;
             font-weight: 800;
             line-height: 1.2;
-        }
-
-        .highlight {
-            color: #ff7300; /* Cor Laranja */
         }
 
         p { 
@@ -81,19 +77,26 @@
             transform: translateY(-3px); /* Efeito de levantar o botão */
         }
 
-        /* Rodapé discreto */
+        /* Rodapé discreto e organizado */
         .footer {
             margin-top: 40px;
             font-size: 0.85rem;
             color: #555;
             font-weight: 600;
             letter-spacing: 1px;
+            line-height: 1.6;
+        }
+        
+        .footer-course {
+            font-weight: 400;
+            font-size: 0.8rem;
+            color: #777; /* Cor ligeiramente mais clara para distinguir do nome */
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Projeto em contexto <span class="highlight">empresarial</span><br>INOVAGAIA</h1>
+        <h1>Projeto em contexto empresarial<br>INOVAGAIA</h1>
         <p>Abaixo encontram-se as ligações para os elementos desenvolvidos durante o estágio.</p>
         
         <div class="links">
@@ -103,7 +106,8 @@
         </div>
 
         <div class="footer">
-            JÚLIO MACEDO &bull; ISPGAYA
+            JÚLIO MACEDO &bull; ISPGAYA<br>
+            <span class="footer-course">Licenciatura em Engenharia Informática &bull; 2023/2026</span>
         </div>
     </div>
 </body>
